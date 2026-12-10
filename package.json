@@ -19,7 +19,7 @@
 		"react-dom": "^18.2.0",
 		"react-icons": "^4.9.0",
 		"react-simple-maps": "^3.0.0",
-		"styled-components": "6.0.0-rc.1",
+		"styled-components": "6.7.0",
 		"three": "0.153.0"
 	},
 	"devDependencies": {
@@ -34,9 +34,18 @@
 		"eslint-plugin-react-hooks": "^4.6.0",
 		"react-error-overlay": "^6.0.11",
 		"unplugin-imagemin": "^0.3.13",
-		"vite": "^4.3.9",
+		"vite": "^6.4.6",
 		"vite-plugin-banner": "^0.7.0",
 		"vite-plugin-progress": "^0.0.7",
 		"vite-plugin-webfont-dl": "^3.7.4"
+	},
+	"overrides": {
+		"css-what": "^8.1.0",
+		"d3-color": "^3.1.0",
+		"dom-serializer": "^3.1.2",
+		"domutils": "^4.1.0",
+		"glob": "^14.0.6",
+		"nanoid": "^5.1.16",
+		"sharp": "^0.35.5"
 	}
 }
